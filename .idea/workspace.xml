@@ -5,99 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="64c334a6-f321-45b5-994d-1a60f8eca3b8" name="Changes" comment="Actualizacion">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SauceDemo_entrega.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/conclusiones.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/conclusionesAPI.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/conclusionesFront.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/readme.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/readmeAPI.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/readmeFront.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/serenity.properties" beforeDir="false" afterPath="$PROJECT_DIR$/serenity.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/01f5288b80adbd3af52a8ed68a4a616d3164f750229f80da1ef344382d948835.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/01f5288b80adbd3af52a8ed68a4a616d3164f750229f80da1ef344382d948835.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/083711ad5793bdf48e379b91e4c23bb19375bc73a387f2070d06ee48b67e365c.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/083711ad5793bdf48e379b91e4c23bb19375bc73a387f2070d06ee48b67e365c.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/098b58b274b89f2da4cadcdff44b525224aba865379d301cfede4d5662ad577b.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/098b58b274b89f2da4cadcdff44b525224aba865379d301cfede4d5662ad577b.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/11e93c36f06749137637e75862db26da9b763e7df1ba46287281c4ef92c302ba.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/13eb2f5c4fef88fd78abb629bf8747c7a067b8cba953752b797dae0e0d444d86.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/1dd264313f8d51a4c1efed73c00903bf710f4fea8b5d8c648768eb61bbb4b0ef.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/1dd264313f8d51a4c1efed73c00903bf710f4fea8b5d8c648768eb61bbb4b0ef.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/1ddede8663587a35b5464d897b7c93abcb6a9a15982e25d7ca35fa4379428cc7.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/1ddede8663587a35b5464d897b7c93abcb6a9a15982e25d7ca35fa4379428cc7.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/228a62ab0b54f9cda1d024130aa4d620b0ebd26aae67a1b8fc14bb4b39c806be.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/26f215298b53300ab828a8abb68ba177fa5b974434a39d64eec5bd409f0d0da8.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/2729752c01b5902c396557c7ae2c2c9058fdb40412552677cd151dea1489d00e.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/2729752c01b5902c396557c7ae2c2c9058fdb40412552677cd151dea1489d00e.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/2729752c01b5902c396557c7ae2c2c9058fdb40412552677cd151dea1489d00e.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/2729752c01b5902c396557c7ae2c2c9058fdb40412552677cd151dea1489d00e.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/2729752c01b5902c396557c7ae2c2c9058fdb40412552677cd151dea1489d00e_screenshots.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/2729752c01b5902c396557c7ae2c2c9058fdb40412552677cd151dea1489d00e_screenshots.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/27579a687664b2a763441d8035544a2baee028d1c7566e44349489f39e80b18a.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/27579a687664b2a763441d8035544a2baee028d1c7566e44349489f39e80b18a.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/2a5b6a7be0f08df02d8ab0b4d4c68648c2695c6c7ef0658c71de4d42b1415b18.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/2a5b6a7be0f08df02d8ab0b4d4c68648c2695c6c7ef0658c71de4d42b1415b18.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/2ec19d7eac3aba86c469765a660193a45b89656a5c10212a47a974b39c6b4716.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/2ec19d7eac3aba86c469765a660193a45b89656a5c10212a47a974b39c6b4716.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/365b16e3ee6f0291b840b9644231fff9e30b16504a367cdf3c6abe85187cb1e6.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/365b16e3ee6f0291b840b9644231fff9e30b16504a367cdf3c6abe85187cb1e6.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/3c07bffd5fe06edf199a85fa4da751b03f09f74a3629088ac0a48e3a84906a52.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/3c07bffd5fe06edf199a85fa4da751b03f09f74a3629088ac0a48e3a84906a52.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/3c9812e4f66660796821277ebdbad17175ea98122656bb5295773a394bdc1b80.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/3e5c451d682c9a07eebbbfad021d3072ea779c50349440e0f32757ba08ce8092.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/3e5c451d682c9a07eebbbfad021d3072ea779c50349440e0f32757ba08ce8092.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760_screenshots.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760_screenshots.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/4d2791ab9a6884c385d372eb39275114525c896486522aca48aafc0de83ad52b.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/4d2791ab9a6884c385d372eb39275114525c896486522aca48aafc0de83ad52b.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/55fad5bb23d786bfbbaef58bbcffd030c5bb253de3ffafbffe5450f66847f987.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/55fad5bb23d786bfbbaef58bbcffd030c5bb253de3ffafbffe5450f66847f987.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/5bcd6f3530e1e96cc8f16f5f59eb856da5ae4158761dc7306aaed9af195799da.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/5f883dd5c4afe1a25f3a5b58d9a0fa6eda17f7e648f4a42073f68dadf113633f.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/64db25d8a73ebc61e4c92ec1ab2f20a669a1ca5d3857a2e900ef954e1e00ae9f.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/64db25d8a73ebc61e4c92ec1ab2f20a669a1ca5d3857a2e900ef954e1e00ae9f.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/65980b9dffd7b989f4abf2978e97506b909786de6f9515653a165800fb7fa466.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/65980b9dffd7b989f4abf2978e97506b909786de6f9515653a165800fb7fa466.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/65980b9dffd7b989f4abf2978e97506b909786de6f9515653a165800fb7fa466.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/65980b9dffd7b989f4abf2978e97506b909786de6f9515653a165800fb7fa466.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/65a2df077748f74ccd607af4e962738958bdf672b0d6b0150ae42bcfa475044e.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/65a2df077748f74ccd607af4e962738958bdf672b0d6b0150ae42bcfa475044e.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/68761699873090904b6acfa51f78d2e6b246bb1afa5cfd8c941d9b8ad8bb8d97.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/68761699873090904b6acfa51f78d2e6b246bb1afa5cfd8c941d9b8ad8bb8d97.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/6c5512236937b92cd7a296b24edb966c2bd94be46b8910f8b129a42d6150eb25.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/6c5512236937b92cd7a296b24edb966c2bd94be46b8910f8b129a42d6150eb25.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/7b042af017e4f78f93ff6ad21dfe3d04774711cc3ad2b4172af8a59467f29a51.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/7b042af017e4f78f93ff6ad21dfe3d04774711cc3ad2b4172af8a59467f29a51.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/7b042af017e4f78f93ff6ad21dfe3d04774711cc3ad2b4172af8a59467f29a51.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/7b042af017e4f78f93ff6ad21dfe3d04774711cc3ad2b4172af8a59467f29a51.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/7ca3aac86b4a3785e624e0f6a1b14d1c5eaea8bfc79afaab5491caf9e43beaf2.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/7ca3aac86b4a3785e624e0f6a1b14d1c5eaea8bfc79afaab5491caf9e43beaf2.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/7ea0a5e2d679b9deeda9910ae4a9bcd3a281e0d908303a9e16e486103e98880c.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/7ea0a5e2d679b9deeda9910ae4a9bcd3a281e0d908303a9e16e486103e98880c.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/834049bf6eb1a630e82815b9185795b3a3f1c204c14ada03ce8c0ef2c777a842.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/834049bf6eb1a630e82815b9185795b3a3f1c204c14ada03ce8c0ef2c777a842.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/8a9c52c2981770225de0ef96360e19e554f0121a8b1718540b335a107e63a245.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/8a9c52c2981770225de0ef96360e19e554f0121a8b1718540b335a107e63a245.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/8abab799623719cfa41f57fb78aef6f8b61f04c60db69065c68c45112b26d7fd.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/8abab799623719cfa41f57fb78aef6f8b61f04c60db69065c68c45112b26d7fd.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/8abab799623719cfa41f57fb78aef6f8b61f04c60db69065c68c45112b26d7fd.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/8abab799623719cfa41f57fb78aef6f8b61f04c60db69065c68c45112b26d7fd.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/9e791b8d16a042c2b8bf90db91f44cf669e53a70b071c1b9c43320459933e4e1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-4ad91932f44bc242e93ec8f8c59b70716364831f64b7a6c94adeb588bf0c9760.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-65980b9dffd7b989f4abf2978e97506b909786de6f9515653a165800fb7fa466.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-65980b9dffd7b989f4abf2978e97506b909786de6f9515653a165800fb7fa466.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-7b042af017e4f78f93ff6ad21dfe3d04774711cc3ad2b4172af8a59467f29a51.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-7b042af017e4f78f93ff6ad21dfe3d04774711cc3ad2b4172af8a59467f29a51.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-8abab799623719cfa41f57fb78aef6f8b61f04c60db69065c68c45112b26d7fd.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-8abab799623719cfa41f57fb78aef6f8b61f04c60db69065c68c45112b26d7fd.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-c0c838db268e5384b6f41365810eb3811f32a887940505816d162ccd2f3ea963.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-c0c838db268e5384b6f41365810eb3811f32a887940505816d162ccd2f3ea963.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-c27f80ece886d66aedb74d91a9972780f888d61083821317689d02d2ce3bd8e1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-c27f80ece886d66aedb74d91a9972780f888d61083821317689d02d2ce3bd8e1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-fe03177b91971ec36f04c11ef3bf80bf4a56921dfd8386e20b4834d934bfb905.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/a727aa61d895d54ae87cc77d469cd7947dbdf6c23bc4d4248dff9996e0cb0610.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/a727aa61d895d54ae87cc77d469cd7947dbdf6c23bc4d4248dff9996e0cb0610.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/a7c7a5ad97d6079bdc48c79d79b13079882e956c3338c78d1e5d686c3a07c235.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/a7c7a5ad97d6079bdc48c79d79b13079882e956c3338c78d1e5d686c3a07c235.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/a7eb48e5e5ae4b0d21ddf67e8766b0d861405a5e289ab420e50cfb94a9ccf83c.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/a7eb48e5e5ae4b0d21ddf67e8766b0d861405a5e289ab420e50cfb94a9ccf83c.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/b4960df93820602a6d37ac1c0539103aad3a82eafbe5d1441466fab2d274cd35.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/b4960df93820602a6d37ac1c0539103aad3a82eafbe5d1441466fab2d274cd35.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/bb8886ed8259a0bfe15c1ecd68ea7360cf3e89184e36db268721e00143790e4b.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/browser-firefox.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/browser-firefox.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/build-info.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/build-info.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/c07e8f27157afc70b48ea6d12003385f5807298db5e7b9c76413678a5a40f1eb.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/c07e8f27157afc70b48ea6d12003385f5807298db5e7b9c76413678a5a40f1eb.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/c0c838db268e5384b6f41365810eb3811f32a887940505816d162ccd2f3ea963.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/c0c838db268e5384b6f41365810eb3811f32a887940505816d162ccd2f3ea963.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/c0c838db268e5384b6f41365810eb3811f32a887940505816d162ccd2f3ea963.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/c0c838db268e5384b6f41365810eb3811f32a887940505816d162ccd2f3ea963.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/c27f80ece886d66aedb74d91a9972780f888d61083821317689d02d2ce3bd8e1.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/c27f80ece886d66aedb74d91a9972780f888d61083821317689d02d2ce3bd8e1.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/c27f80ece886d66aedb74d91a9972780f888d61083821317689d02d2ce3bd8e1.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/c27f80ece886d66aedb74d91a9972780f888d61083821317689d02d2ce3bd8e1.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/capabilities.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/capabilities.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/cd276fdfb9cbca896db579ddeb03feffa7dd6840c934ca1871bbc71d2ccef435.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/cd276fdfb9cbca896db579ddeb03feffa7dd6840c934ca1871bbc71d2ccef435.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/d3351201dd2ef644ad3495fb7dc7e470c0902b91f3c913f7c80c130fbae671cc.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/d3351201dd2ef644ad3495fb7dc7e470c0902b91f3c913f7c80c130fbae671cc.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/e340c47d3d10f995fe5736a99d242f679192acb8c469ccd139af8cf808038301.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/e340c47d3d10f995fe5736a99d242f679192acb8c469ccd139af8cf808038301.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/e493309d0031091ae9bf9b0514e9bd2a4ec8a30b51666202759471906f7af061.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/e493309d0031091ae9bf9b0514e9bd2a4ec8a30b51666202759471906f7af061.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/e658874645beba2a93b5a11bbe54c501e98ea99195e06ab0f153fb9dc9f82bc3.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/e658874645beba2a93b5a11bbe54c501e98ea99195e06ab0f153fb9dc9f82bc3.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/ea625be6a1a1f29a86805c3be1941eee1afa03039be30d31b476691be719f2e6.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/ea625be6a1a1f29a86805c3be1941eee1afa03039be30d31b476691be719f2e6.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/ef7fb3f240bd313015d7773b1719b732535530a055dece3d05e87e2b3dadc9b3.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/ef7fb3f240bd313015d7773b1719b732535530a055dece3d05e87e2b3dadc9b3.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/f02d706ced9623da45b4b5b70a1354fb0f19da63e2c5c86c93980062131f775a.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/f19e7d383a8822fb7581b7b738a94df680dca0ebba36f09f040ae82d40eb046e.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/f8f118ef68498896b043572af403da06a13ef5be88456c9bad195324e1002f06.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/f8f118ef68498896b043572af403da06a13ef5be88456c9bad195324e1002f06.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/fa9efcc56782eae825b74e37c5f9ba070958e2f5bbd0385f9edeb0374c30c6d8.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/fe03177b91971ec36f04c11ef3bf80bf4a56921dfd8386e20b4834d934bfb905.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/fe03177b91971ec36f04c11ef3bf80bf4a56921dfd8386e20b4834d934bfb905.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/fe03177b91971ec36f04c11ef3bf80bf4a56921dfd8386e20b4834d934bfb905.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/fe03177b91971ec36f04c11ef3bf80bf4a56921dfd8386e20b4834d934bfb905.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/fe03177b91971ec36f04c11ef3bf80bf4a56921dfd8386e20b4834d934bfb905_screenshots.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/fe03177b91971ec36f04c11ef3bf80bf4a56921dfd8386e20b4834d934bfb905_screenshots.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/serenity-summary.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/serenity-summary.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/summary.txt" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/summary.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -159,6 +68,9 @@
       <entry key="agent-panel" value="Auto" />
       <entry key="chat-panel" value="Auto" />
     </selectedModels>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="3694" />
   </component>
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
@@ -463,7 +375,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772589918434</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Actualizacion">
+      <option name="closed" value="true" />
+      <created>1779936667528</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1779936667528</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
