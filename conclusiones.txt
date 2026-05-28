@@ -1,0 +1,82 @@
+HALLAZGOS Y CONCLUSIONES
+
+EJERCICIO 1 - AUTOMATIZACION E2E FRONT/UI
+
+Hallazgos:
+
+1. El flujo de compra en SauceDemo esta automatizado en el feature:
+   src/test/resources/features/ui/shopping.feature
+
+2. El escenario principal esta etiquetado con @checkout y @shopping.
+
+3. El flujo automatizado cubre:
+   - Inicio de sesion.
+   - Agregado de dos productos al carrito.
+   - Visualizacion del carrito.
+   - Diligenciamiento del formulario de compra.
+   - Finalizacion de la compra.
+   - Validacion de la confirmacion final.
+
+4. La validacion final usa el texto:
+   Thank you for your order
+
+5. En el enunciado el usuario y clave aparecen traducidos como usuario_estandar y salsa_secreta.
+   En SauceDemo los valores reales aceptados son:
+   standard_user y secret_sauce.
+
+Conclusion:
+
+El ejercicio E2E de Front/UI se encuentra implementado y fue ejecutado correctamente.
+La prueba finalizo con BUILD SUCCESSFUL al ejecutar el tag @checkout.
+
+EJERCICIO 2 - AUTOMATIZACION API PETSTORE
+
+Hallazgos:
+
+1. El flujo de API para mascotas esta automatizado en el feature:
+   src/test/resources/features/api/petstore_pet_crud.feature
+
+2. El escenario principal esta etiquetado con @petstore_pet_crud.
+
+3. El flujo automatizado cubre:
+   - Crear mascota con POST /pet.
+   - Consultar mascota por ID con GET /pet/{id}.
+   - Actualizar nombre y estatus con PUT /pet.
+   - Consultar mascotas por estatus sold con GET /pet/findByStatus?status=sold.
+
+4. Entradas usadas en la prueba:
+   - id: 9270527
+   - nombre inicial: Firulais QA
+   - estado inicial: available
+   - nombre actualizado: Firulais QA vendido
+   - estado actualizado: sold
+
+5. Salidas validadas:
+   - Codigo HTTP 200 en creacion.
+   - Codigo HTTP 200 en consulta por ID.
+   - Codigo HTTP 200 en actualizacion.
+   - Codigo HTTP 200 en consulta por estatus.
+   - ID, nombre y estatus correctos en las respuestas.
+   - La mascota modificada aparece dentro de la busqueda por estatus sold.
+
+6. La API publica de Petstore contiene datos compartidos por muchos usuarios.
+   Por esta razon, la busqueda por estatus sold retorna muchos registros.
+   La validacion correcta es confirmar que dentro de esa lista este el ID de la mascota creada.
+
+Conclusion:
+
+El ejercicio API de Petstore se encuentra implementado y fue ejecutado correctamente.
+La prueba finalizo con BUILD SUCCESSFUL al ejecutar el tag @petstore_pet_crud.
+
+CONCLUSION GENERAL
+
+Los dos ejercicios solicitados estan implementados en el proyecto usando Serenity BDD,
+Cucumber y el patron Screenplay. Ambos cuentan con features, step definitions,
+tasks, entidades o page objects segun corresponde, ejecucion por tags y reportes
+generados por Serenity.
+
+Pendiente externo al codigo:
+
+El enunciado tambien solicita crear un repositorio publico en GitHub y colocar la URL
+en los comentarios del ejercicio. Esa accion debe realizarse fuera del proyecto local
+o con credenciales de GitHub configuradas.

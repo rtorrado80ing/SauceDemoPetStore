@@ -1,0 +1,34 @@
+trigger:
+  - main
+
+pool:
+  vmImage: windows-latest
+
+jobs:
+  - job: Serenity_CI_AzureDevOps
+    displayName: "Serenity CI + Azure"
+    timeoutInMinutes: 60
+
+    steps:
+      - task: CmdLine@2
+        displayName: "Run Gradle Tests"
+        inputs:
+          script: "gradle clean aggregate test --tests *Runner -i"
+
+      - task: ArchiveFiles@2
+        displayName: "Comprimir carpeta target"
+        condition: succeededOrFailed()
+        inputs:
+          rootFolderOrFile: "$(System.DefaultWorkingDirectory)/target"
+          includeRootFolder: true
+          archiveType: "zip"
+          archiveFile: "$(Build.ArtifactStagingDirectory)/target-$(Build.BuildNumber).zip"
+          replaceExistingArchive: true
+
+      - task: PublishBuildArtifacts@1
+        displayName: "Publicar Reporte como Artefacto"
+        condition: succeededOrFailed()
+        inputs:
+          PathtoPublish: "$(Build.ArtifactStagingDirectory)/target-$(Build.BuildNumber).zip"
+          ArtifactName: "test-report-$(Build.BuildNumber)"
+          publishLocation: "Container"
