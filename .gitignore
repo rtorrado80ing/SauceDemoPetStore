@@ -1,42 +1,101 @@
-.gradle
+###############################
+#  ARCHIVOS DE SERENITY BDD
+###############################
+target/
+.serenity/
+.serenity-cache/
+site/
+serenity-output/
+serenity-report/
+serenity-summary.html
+serenity.properties.bak
+
+# Reportes HTML y JSON de ejecución
+**/target/site/serenity/*
+**/target/serenity/*
+**/target/*.json
+
+###############################
+#  GRADLE
+###############################
+.gradle/
 build/
 !gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
+# Logs
+*.log
+
+###############################
+#  JAVA
+###############################
+*.class
+*.jar
+*.war
+*.ear
 *.iml
+
+###############################
+#  CUCUMBER
+###############################
+cucumber-report/
+**/cucumber.json
+
+###############################
+#  INTELLIJ / IDEA
+###############################
+.idea/
+*.iws
 *.ipr
+*.iml
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
-### VS Code ###
+###############################
+#  VSCODE
+###############################
 .vscode/
 
-### Mac OS ###
+###############################
+#  SISTEMAS OPERATIVOS
+###############################
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+
+###############################
+#  ARCHIVOS TEMPORALES
+###############################
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.stash
+
+###############################
+#  CONFIGURACIONES SENSIBLES
+###############################
+# Tokens, keys, PATs, env
+.env
+*.env
+*.key
+*.pem
+*.p12
+*.crt
+
+
+###############################
+#  OTROS
+###############################
+# ZIPs y archivos pesados
+*.zip
+*.7z
+*.rar
+*.gz
+*.tar
+
