@@ -1,4 +1,4 @@
-Serenity report generated 27-05-2026 20:31:31
+Serenity report generated 27-05-2026 21:32:15
 
 Number of scenarios:  8
 Number of test cases: 8

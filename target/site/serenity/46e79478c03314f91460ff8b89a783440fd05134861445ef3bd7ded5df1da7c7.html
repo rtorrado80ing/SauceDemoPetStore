@@ -187,7 +187,7 @@
         <div id="logo"><a href="index.html"><img src="images/serenity-logo.png" border="0"/></a></div>
         <div id="projectname-banner" style="float:right">
             <span class="projectname">
-                <span class="projecttitle">SauceDemo Test Automation</span>
+                <span class="projecttitle">SauceDemoPetStore Test Automation</span>
                 <span class="projectsubtitle"></span>
             </span>
         </div>
@@ -201,10 +201,10 @@
             <span class="breadcrumbs">
             <a href='index.html'>Home</a> > <a href="capabilities.html">Requirements</a>
 
-                > <a href="#">Ui</a>
+                > <a href="#">Api</a>
 
 
-                    > <span class="truncate-40">Login to saucedemo</span>
+                    > <span class="truncate-40">Cerrar sesi&oacute;n de usuario en petstore</span>
 
             </span>
         </div>
@@ -246,16 +246,15 @@
 
                                     <div class="col-sm-12">
                                         <span>
-                                            <h2><i class="bi bi-book"></i> Feature: Login to saucedemo</h2>
+                                            <h2><i class="bi bi-book"></i> Feature: Cerrar sesi&oacute;n de usuario en petstore</h2>
                                         </span>
                                     </div>
                                 </div>
                             </div>
                         </div>
                             <div class="requirementNarrativeTitle">
-                                As a user of SauceDemo<br />
-I want to be able to login with valid credentials<br />
-So that I can access the products page
+                                Como QA Tester   Quiero cerrar la sesión de un usuario en la API<br />
+Para verificar el endpoint de logout
                             </div>
 
                     </div>
@@ -502,14 +501,14 @@ So that I can access the products page
 
         // Options define for display value on top of bars
         const outcomeDetailsReports = [
-            { title: 'Passing Test Cases', link: "f62664efdd7a2d17e625bf356e0fc77d8088bd787c34c5f5c6407ec6e3430ab7.html" },
-            { title: 'Pending Test Cases', link: "62a727e1c7fcd1e1964559f9bc2a1e8b086643fc5ab0304ff3f1603a2da896a6.html" },
-            { title: 'Ignored Test Cases', link: "3b97a1c8ae4a97464a3a6509eff7203629b7e4180621a9c29b7b1dfe2a4ed654.html" },
-            { title: 'Skipped Test Cases', link: "132bff0faaf7a1475dc889366a0b8d44ba9401537cad74ce4398dfe9a7db08e4.html" },
-            { title: 'Aborted Test Cases',  link: "9b4f0eef13d0c97f1c1052b1bb8090dc49a43a09147c34aa4516a652bb521d5e.html"},
-            { title: 'Failed Test Cases', link: "e843f47af855c21cf0f1a741b91b87bce4da51044e2d3a98ab25a239b7232804.html"  },
-            { title: 'Broken Test Cases', link: "88c49bc9230107c1cb117fc3834e4d371286105b851912ccdf1dae4191b3ff83.html"    },
-            { title: 'Compromised Test Cases',  link: "9efa37097764df392e83563404ab8958ad61c1857c0e1f934ab9b459966a3581.html" },
+            { title: 'Passing Test Cases', link: "c9498ae0280cf51e71f1bd7af83013bdc1452605229af0dda5a2c65321a5fc52.html" },
+            { title: 'Pending Test Cases', link: "a5bb06598d774886ca5fc6c72cc5a38800feba00a38d94eb985e13eb99ea2524.html" },
+            { title: 'Ignored Test Cases', link: "7e534de97d2c24f8596d9685c099cfa43c28ba5f0a52df61f9d1dfcc8a07d8af.html" },
+            { title: 'Skipped Test Cases', link: "c306c48d40fbc821ac4b08d23fe139db677770b777dea8e635cb0bd28ccf1520.html" },
+            { title: 'Aborted Test Cases',  link: "214121d6bb8e6e18515dcef74f3735fc4203af05ccfc21b6497af550e0ba30ef.html"},
+            { title: 'Failed Test Cases', link: "a046c04504269bee95fbf9f5a6dd035943ad858cabde229170fc81043699aff5.html"  },
+            { title: 'Broken Test Cases', link: "a7a606d37db2988d488e1cbde0287095f74b761f8184dae2f8de5f6aad7559f4.html"    },
+            { title: 'Compromised Test Cases',  link: "1fa1dfed5cb646310925755c52a4c76bb0ee34b9ad63e1992651477d4ebfeaf4.html" },
         ]
         const outcomeData = {
             labels: ['Passing Test Cases', 'Pending Test Cases', 'Ignored Test Cases', 'Skipped Test Cases', 'Aborted Test Cases', 'Failed Test Cases', 'Broken Test Cases', 'Compromised Test Cases','Undefined Test Cases'],
@@ -596,14 +595,14 @@ So that I can access the products page
 
         // Options define for display value on top of bars
         const requirementsOutcomeDetailsReports = [
-            { title: 'Passing Test Cases', link: "f62664efdd7a2d17e625bf356e0fc77d8088bd787c34c5f5c6407ec6e3430ab7.html" },
-            { title: 'Pending Test Cases', link: "62a727e1c7fcd1e1964559f9bc2a1e8b086643fc5ab0304ff3f1603a2da896a6.html" },
-            { title: 'Ignored Test Cases', link: "3b97a1c8ae4a97464a3a6509eff7203629b7e4180621a9c29b7b1dfe2a4ed654.html" },
-            { title: 'Skipped Test Cases', link: "132bff0faaf7a1475dc889366a0b8d44ba9401537cad74ce4398dfe9a7db08e4.html" },
-            { title: 'Aborted Test Cases',  link: "9b4f0eef13d0c97f1c1052b1bb8090dc49a43a09147c34aa4516a652bb521d5e.html"},
-            { title: 'Failed Test Cases', link: "e843f47af855c21cf0f1a741b91b87bce4da51044e2d3a98ab25a239b7232804.html"  },
-            { title: 'Broken Test Cases', link: "88c49bc9230107c1cb117fc3834e4d371286105b851912ccdf1dae4191b3ff83.html"    },
-            { title: 'Compromised Test Cases',  link: "9efa37097764df392e83563404ab8958ad61c1857c0e1f934ab9b459966a3581.html" },
+            { title: 'Passing Test Cases', link: "c9498ae0280cf51e71f1bd7af83013bdc1452605229af0dda5a2c65321a5fc52.html" },
+            { title: 'Pending Test Cases', link: "a5bb06598d774886ca5fc6c72cc5a38800feba00a38d94eb985e13eb99ea2524.html" },
+            { title: 'Ignored Test Cases', link: "7e534de97d2c24f8596d9685c099cfa43c28ba5f0a52df61f9d1dfcc8a07d8af.html" },
+            { title: 'Skipped Test Cases', link: "c306c48d40fbc821ac4b08d23fe139db677770b777dea8e635cb0bd28ccf1520.html" },
+            { title: 'Aborted Test Cases',  link: "214121d6bb8e6e18515dcef74f3735fc4203af05ccfc21b6497af550e0ba30ef.html"},
+            { title: 'Failed Test Cases', link: "a046c04504269bee95fbf9f5a6dd035943ad858cabde229170fc81043699aff5.html"  },
+            { title: 'Broken Test Cases', link: "a7a606d37db2988d488e1cbde0287095f74b761f8184dae2f8de5f6aad7559f4.html"    },
+            { title: 'Compromised Test Cases',  link: "1fa1dfed5cb646310925755c52a4c76bb0ee34b9ad63e1992651477d4ebfeaf4.html" },
             { title: 'Undefined Test Cases',  link: "" },
         ]
         const requirementsOutcomeData = {
@@ -693,14 +692,14 @@ So that I can access the products page
         // Options define for display value on top of bars
 
         const severityDetailsReports = [
-            { title: 'Passing Scenarios', link: "f62664efdd7a2d17e625bf356e0fc77d8088bd787c34c5f5c6407ec6e3430ab7.html" },
-            { title: 'Pending Scenarios', link: "62a727e1c7fcd1e1964559f9bc2a1e8b086643fc5ab0304ff3f1603a2da896a6.html" },
-            { title: 'Ignored Scenarios', link: "3b97a1c8ae4a97464a3a6509eff7203629b7e4180621a9c29b7b1dfe2a4ed654.html" },
-            { title: 'Skipped Scenarios', link: "132bff0faaf7a1475dc889366a0b8d44ba9401537cad74ce4398dfe9a7db08e4.html" },
-            { title: 'Aborted Scenarios',  link: "9b4f0eef13d0c97f1c1052b1bb8090dc49a43a09147c34aa4516a652bb521d5e.html"},
-            { title: 'Failed Scenarios', link: "e843f47af855c21cf0f1a741b91b87bce4da51044e2d3a98ab25a239b7232804.html"  },
-            { title: 'Broken Scenarios', link: "88c49bc9230107c1cb117fc3834e4d371286105b851912ccdf1dae4191b3ff83.html"    },
-            { title: 'Compromised Scenarios',  link: "9efa37097764df392e83563404ab8958ad61c1857c0e1f934ab9b459966a3581.html" },
+            { title: 'Passing Scenarios', link: "c9498ae0280cf51e71f1bd7af83013bdc1452605229af0dda5a2c65321a5fc52.html" },
+            { title: 'Pending Scenarios', link: "a5bb06598d774886ca5fc6c72cc5a38800feba00a38d94eb985e13eb99ea2524.html" },
+            { title: 'Ignored Scenarios', link: "7e534de97d2c24f8596d9685c099cfa43c28ba5f0a52df61f9d1dfcc8a07d8af.html" },
+            { title: 'Skipped Scenarios', link: "c306c48d40fbc821ac4b08d23fe139db677770b777dea8e635cb0bd28ccf1520.html" },
+            { title: 'Aborted Scenarios',  link: "214121d6bb8e6e18515dcef74f3735fc4203af05ccfc21b6497af550e0ba30ef.html"},
+            { title: 'Failed Scenarios', link: "a046c04504269bee95fbf9f5a6dd035943ad858cabde229170fc81043699aff5.html"  },
+            { title: 'Broken Scenarios', link: "a7a606d37db2988d488e1cbde0287095f74b761f8184dae2f8de5f6aad7559f4.html"    },
+            { title: 'Compromised Scenarios',  link: "1fa1dfed5cb646310925755c52a4c76bb0ee34b9ad63e1992651477d4ebfeaf4.html" },
         ]
         const severityData = {
             labels: ['Passing', 'Pending', 'Ignored', 'Skipped', 'Aborted', 'Failed', 'Broken', 'Compromised'],
@@ -771,14 +770,14 @@ So that I can access the products page
 
         // Options define for display value on top of bars
         const durationDetailsReports = [
-                {title: "Under 1 second", link: "8cb291b2c42ff9d8bba1eb19ef98ddb51cbc852c9e2f47f6b166748971c34927.html"},
-                {title: "1 to 10 seconds", link: "dc839969e116bf05b136742540728f2fec4136b75a88e1c194f6c78dac702f95.html"},
-                {title: "10 to 30 seconds", link: "11c80054d03d8739afd9d1ac5a366d0b25d63e9a0fde3de5888c64513397cbb5.html"},
-                {title: "30 to 60 seconds", link: "f83224c8d58cbd84fc214726b067f25b5da0dc73a5800ea2850b54e56cedec31.html"},
-                {title: "1 to 2 minutes", link: "a4c4f19ce58d6552da732a846c67e0d1266af7bdc6588d3cb8fdf8834c775c07.html"},
-                {title: "2 to 5 minutes", link: "f8fa0ee2c0c29e3e57ce1b78b69c09b671c076fa78df8b61be82a3e0902e777c.html"},
-                {title: "5 to 10 minutes", link: "946a6f4a28a0997b9b42fd163d044718c7c496e7f785340e8f123f782b4c273b.html"},
-                {title: "10 minutes or over", link: "2422b2e5afc2e491dd2e49808879b19c5599d0bd190db8ed3ca09826e2073fc8.html"},
+                {title: "Under 1 second", link: "f86c8363cdf8a126f39bea2e90a3f849adb05a8b7e325627faf13803181ac07e.html"},
+                {title: "1 to 10 seconds", link: "f7f4e4e35daee76e89dcadd0734de30575550d00c02e5c98862559c09a384d71.html"},
+                {title: "10 to 30 seconds", link: "7b77a87bf5a1fb043c5083072f241d040cf889c44068f93948883d6e3510bace.html"},
+                {title: "30 to 60 seconds", link: "b41e43e263ac56915c10f808429aff26c6ad74a1d721c7a44c27902d7c48561d.html"},
+                {title: "1 to 2 minutes", link: "fce522afe80cf3c86e54412e49a22e66915c06060d5dc01fd18b3889de609593.html"},
+                {title: "2 to 5 minutes", link: "717a58eee206d73ca9d646346de4e3523d310e5c5bab850266137a06d7604c1a.html"},
+                {title: "5 to 10 minutes", link: "8a98df9ed18e5b626debc51dbc02cf3d3c8522771943f42c812a7c66f6f43f6f.html"},
+                {title: "10 minutes or over", link: "b31b500d01fb6c1ebdb2c9881c59983dffb8b313cdb6b0e20b95cfef9cf0aa13.html"},
         ]
         // The Severity bar chart
         const durationChartCtx = document.getElementById('durationChart');

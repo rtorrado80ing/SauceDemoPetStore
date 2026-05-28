@@ -1,6 +1,3 @@
-// settings.gradle
-
-// Nombre del proyecto raíz (como aparece en IDEs y en los reportes de Gradle/Serenity)
-rootProject.name = "SauceDemo"
+rootProject.name = "SauceDemoPetStore"
 
 

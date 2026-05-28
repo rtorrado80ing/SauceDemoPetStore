@@ -8,6 +8,15 @@ Incluye:
 - Pruebas **API** sobre [Swagger Petstore](https://petstore.swagger.io)
 - Reportes HTML generados con Serenity BDD
 
+## Descarga del repositorio
+
+Para descargar el proyecto desde GitHub:
+
+```powershell
+git clone https://github.com/rtorrado80ing/SauceDemoPetStore.git
+cd SauceDemoPetStore
+```
+
 ## Tecnologías
 
 - Java 17
